@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explora Valle</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+html{scroll-behavior:smooth;}
+
+:root{
+  --bg:#0b0f1a;
+  --card:#111827;
+  --text:white;
+}
+
+.light{
+  --bg:#f5f5f5;
+  --card:#ffffff;
+  --text:#111;
+}
+
+body{
+  margin:0;
+  font-family:Poppins;
+  background:var(--bg);
+  color:var(--text);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+  background:#111;
+  position:sticky;
+  top:0;
+}
+
+nav a{
+  color:white;
+  margin:10px;
+  text-decoration:none;
+}
+
+.controls{
+  position:fixed;
+  top:10px;
+  left:20px;
+  z-index:1000;
+  display:flex;
+  gap:10px;
+}
+
+.controls button{
+  background:#1f2937;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.section{padding:60px 40px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+
+.card{
+  background:var(--card);
+  padding:15px;
+  border-radius:15px;
+}
+
+img{width:100%;border-radius:10px;}
+.review{margin-top:10px;font-size:14px;}
+.stars{color:gold;}
+
+footer{text-align:center;padding:20px;font-weight:600;}
+</style>
+</head>
+
+<body>
+
+<div class="controls">
+<button onclick="toggleLang()" id="langBtn">ENG</button>
+<button onclick="toggleTheme()">🌙 / ☀️</button>
+</div>
+
+<nav>
+<h2>Explora Valle</h2>
+<div>
+<a href="#lugares">Lugares</a>
+<a href="#gastronomia">Gastronomía</a>
+<a href="#cultura">Cultura</a>
+<a href="#rutas">Rutas</a>
+</div>
+</nav>
+
+<!-- LUGARES -->
+<section id="lugares" class="section">
+<h2>Lugares Turísticos</h2>
+
+<h3>Naturaleza</h3>
+<div class="grid">
+
+<div class="card">
+<img src="https://90minutos.co/wp-content/uploads/2025/02/MEDIDAS-90-4-2.jpg">
+<h4>Cristo Rey</h4>
+<p>Monumento icónico con vista panorámica de Cali.</p>
+<div class="review">★★★★★ Camila: La vista desde arriba es impresionante, especialmente al atardecer donde se ve toda la ciudad iluminada.</div>
+<div class="review">★★★★☆ Luis: Muy buen lugar para fotos, aunque hay que subir con tiempo porque se llena bastante.</div>
+</div>
+
+<div class="card">
+<img src="https://cdn.colombia.com/sdi/2012/12/20/rio-pance-1141161.jpg">
+<h4>Río Pance</h4>
+<p>Zona natural perfecta para descansar.</p>
+<div class="review">★★★★★ Juan: El agua es súper fresca y el ambiente es tranquilo, ideal para desconectarse de la ciudad.</div>
+<div class="review">★★★★☆ Sara: Muy bonito, aunque recomiendo ir temprano porque después llega mucha gente.</div>
+</div>
+
+<div class="card">
+<img src="https://www.parquesnacionales.gov.co/wp-content/uploads/2025/04/PNN-FARALLONES-DE-CALI-FOTO-CRISTHIAN-ALFONSO-PIMIENTO-ORDON%CC%83EZ-10.jpg">
+<h4>Farallones</h4>
+<p>Parque natural con biodiversidad.</p>
+<div class="review">★★★★★ Laura: Es un lugar increíble para hacer senderismo, lleno de naturaleza y aire puro.</div>
+<div class="review">★★★★☆ Diego: Muy recomendado si te gusta la aventura, pero hay que ir bien preparado.</div>
+</div>
+
+</div>
+
+<h3>Históricos</h3>
+<div class="grid">
+
+<div class="card">
+<img src="https://image-tc.galaxy.tf/wijpeg-awynauyfmlk01df9uq5b4uczd/ermita-church_standard.jpg">
+<h4>La Ermita</h4>
+<p>Iglesia emblemática de Cali.</p>
+<div class="review">★★★★★ Andrés: La arquitectura es hermosa, parece sacada de Europa, vale totalmente la visita.</div>
+<div class="review">★★★★☆ Paula: Muy bien conservada, además el entorno es muy agradable para caminar.</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW00XoF0OewclUgSDxrOtgoqsAZTVPyuVHIA&s">
+<h4>La Tertulia</h4>
+<p>Museo de arte moderno.</p>
+<div class="review">★★★★★ Carlos: Excelente museo, las exposiciones son muy interesantes y diferentes.</div>
+<div class="review">★★★★☆ Ana: Buen lugar cultural, perfecto para aprender y pasar una tarde tranquila.</div>
+</div>
+
+<div class="card">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/75/5b/23/het-plein-ligt-er-zeer.jpg">
+<h4>Plaza Caicedo</h4>
+<p>Centro histórico.</p>
+<div class="review">★★★★★ Mateo: Es el corazón de la ciudad, siempre hay movimiento y actividades.</div>
+<div class="review">★★★★☆ Luisa: Bonito lugar para conocer la historia de Cali y tomar fotos.</div>
+</div>
+
+</div>
+</section>
+
+<!-- GASTRONOMIA -->
+<section id="gastronomia" class="section">
+<h2>Gastronomía</h2>
+
+<h3>Comida típica</h3>
+<div class="grid">
+
+<div class="card">
+<img src="https://media-cdn.tripadvisor.com/media/photo-s/12/7a/2c/04/sancocho-valluno.jpg">
+<h4>Sancocho Valluno</h4>
+<p>Sopa tradicional valluna.</p>
+<div class="review">★★★★★ Andrés: Tiene un sabor muy casero, se siente la tradición en cada cucharada.</div>
+<div class="review">★★★★☆ Marta: Muy rico, especialmente cuando lo acompañan con arroz y aguacate.</div>
+</div>
+
+<div class="card">
+<img src="https://cdn.inoutdelivery.com/ppc.inoutdelivery.com/lg/1754144595462-EMPANADAS%20VALLUNAS.jpg">
+<h4>Empanadas</h4>
+<p>Fritas rellenas de carne.</p>
+<div class="review">★★★★★ Daniela: Crujientes por fuera y jugosas por dentro, con ají quedan perfectas.</div>
+<div class="review">★★★★☆ Luis: Muy buenas para un snack rápido, recomendadas.</div>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/736x/b5/9c/7b/b59c7b4546c904a4cc13da2fe5ea2dd9.jpg">
+<h4>Cholado</h4>
+<p>Postre frío con frutas.</p>
+<div class="review">★★★★★ Mariana: Súper refrescante, perfecto para el calor de Cali.</div>
+<div class="review">★★★★☆ Pedro: Muy dulce pero delicioso, ideal después de caminar.</div>
+</div>
+
+</div>
+</section>
+
+<!-- CULTURA -->
+<section id="cultura" class="section">
+<h2>Cultura</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://www.corfecali.com.co/wp-content/uploads/2025/12/97f278e3-55fe-4759-a3b4-2d3a8a86361d-1024x683.jpg">
+<h4>Feria de Cali</h4>
+<p>Evento cultural principal.</p>
+<div class="review">★★★★★ Diego: La energía es increíble, hay música, baile y mucha cultura en cada rincón.</div>
+<div class="review">★★★★☆ Ana: Muy divertida, aunque hay que planear bien para disfrutarla al máximo.</div>
+</div>
+
+<div class="card">
+<img src="https://files.lafm.com.co/assets/public/2024-10/cali_1.jpg">
+<h4>Salsa</h4>
+<p>Identidad caleña.</p>
+<div class="review">★★★★★ Laura: El ambiente de salsa en Cali es único, se siente en todas partes.</div>
+<div class="review">★★★★☆ Pedro: Muy buena experiencia, incluso si no sabes bailar.</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH-VNlNGICLMeVvtG_EkOmyjqE2Ki9iCjcgg&s">
+<h4>Artesanías</h4>
+<p>Productos hechos a mano.</p>
+<div class="review">★★★★★ Juan: Se nota el trabajo artesanal, cada pieza es única.</div>
+<div class="review">★★★★☆ Ana: Muy bonitas, ideales como recuerdo.</div>
+</div>
+
+</div>
+</section>
+
+<!-- RUTAS -->
+<section id="rutas" class="section">
+<h2>Rutas Turísticas</h2>
+<iframe src="https://www.google.com/maps?q=Cali&output=embed" width="100%" height="300"></iframe>
+</section>
+
+<footer>
+JEREMY ALEJANDRO BALANTA CORRALES - UNAD
+</footer>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("light");
+}
+
+let translated = false;
+
+const dictionary = {
+"Lugares":"Places",
+"Gastronomía":"Gastronomy",
+"Cultura":"Culture",
+"Rutas":"Routes",
+"Lugares Turísticos":"Tourist Places",
+"Naturaleza":"Nature",
+"Históricos":"Historical",
+"Comida típica":"Typical Food",
+"Rutas Turísticas":"Tourist Routes"
+};
+
+function toggleLang(){
+  const elements = document.querySelectorAll("h2,h3,h4,p,a");
+  const btn = document.getElementById("langBtn");
+
+  elements.forEach(el=>{
+    if(!translated){
+      if(dictionary[el.innerText]){
+        el.innerText = dictionary[el.innerText];
+      }
+    }else{
+      location.reload();
+    }
+  });
+
+  btn.innerText = translated ? "ENG" : "ESP";
+  translated = !translated;
+}
+</script>
+
+</body>
+</html>
